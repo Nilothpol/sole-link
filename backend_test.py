@@ -84,8 +84,19 @@ class SoulLinkAPITester:
             try:
                 start_time = time.time()
                 
-                # Test without auth header
-                response = self.session.get(f"{self.base_url}{endpoint}")
+                # Test without auth header - use appropriate HTTP method
+                if endpoint in ["/partner/connect", "/partner/breakup"]:
+                    response = self.session.post(f"{self.base_url}{endpoint}")
+                elif endpoint == "/chat/messages" and endpoint.endswith("messages"):
+                    # For POST endpoints, use POST
+                    if endpoint == "/chat/messages":
+                        response = self.session.post(f"{self.base_url}{endpoint}")
+                    else:
+                        response = self.session.get(f"{self.base_url}{endpoint}")
+                elif endpoint == "/memories":
+                    response = self.session.post(f"{self.base_url}{endpoint}")
+                else:
+                    response = self.session.get(f"{self.base_url}{endpoint}")
                 response_time = time.time() - start_time
                 
                 if response.status_code == 403:
