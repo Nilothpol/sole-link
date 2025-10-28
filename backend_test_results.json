@@ -1,177 +1,177 @@
 {
-  "timestamp": "2025-10-28T06:34:37.966162",
+  "timestamp": "2025-10-28T06:35:10.125980",
   "backend_url": "https://couple-chat-9.preview.emergentagent.com/api",
   "total_tests": 24,
-  "passed": 20,
-  "failed": 4,
+  "passed": 24,
+  "failed": 0,
   "results": [
     {
       "test": "API Health Check",
       "success": true,
       "details": "Status: 200, Message: SoulLink API - Where hearts connect \u2764\ufe0f",
-      "response_time": 0.07459592819213867,
-      "timestamp": "2025-10-28T06:34:37.450670"
+      "response_time": 0.07265686988830566,
+      "timestamp": "2025-10-28T06:35:09.451654"
     },
     {
       "test": "Database Connectivity",
       "success": true,
       "details": "Server is running, database likely connected",
-      "response_time": 0.011401891708374023,
-      "timestamp": "2025-10-28T06:34:37.462123"
+      "response_time": 0.05153369903564453,
+      "timestamp": "2025-10-28T06:35:09.503240"
     },
     {
       "test": "Firebase Integration",
       "success": true,
       "details": "Firebase auth middleware is working (proper error message)",
-      "response_time": 0.010566949844360352,
-      "timestamp": "2025-10-28T06:34:37.472746"
+      "response_time": 0.011197805404663086,
+      "timestamp": "2025-10-28T06:35:09.514493"
     },
     {
       "test": "Auth Middleware - /users/profile (no auth)",
       "success": true,
       "details": "Correctly rejected with 403",
-      "response_time": 0.009044408798217773,
-      "timestamp": "2025-10-28T06:34:37.481830"
+      "response_time": 0.05070948600769043,
+      "timestamp": "2025-10-28T06:35:09.565245"
     },
     {
       "test": "Auth Middleware - /users/profile (invalid token)",
       "success": true,
       "details": "Correctly rejected invalid token",
-      "response_time": 0.04856157302856445,
-      "timestamp": "2025-10-28T06:34:37.530426"
+      "response_time": 0.012278079986572266,
+      "timestamp": "2025-10-28T06:35:09.577558"
     },
     {
       "test": "Auth Middleware - /users/partner (no auth)",
       "success": true,
       "details": "Correctly rejected with 403",
-      "response_time": 0.01124262809753418,
-      "timestamp": "2025-10-28T06:34:37.541710"
+      "response_time": 0.05055093765258789,
+      "timestamp": "2025-10-28T06:35:09.628145"
     },
     {
       "test": "Auth Middleware - /users/partner (invalid token)",
       "success": true,
       "details": "Correctly rejected invalid token",
-      "response_time": 0.049205780029296875,
-      "timestamp": "2025-10-28T06:34:37.590957"
+      "response_time": 0.009332418441772461,
+      "timestamp": "2025-10-28T06:35:09.637534"
     },
     {
       "test": "Auth Middleware - /partner/connect (no auth)",
-      "success": false,
-      "details": "Expected 401/403, got 405",
-      "response_time": 0.007847309112548828,
-      "timestamp": "2025-10-28T06:34:37.598844"
+      "success": true,
+      "details": "Correctly rejected with 403",
+      "response_time": 0.05134224891662598,
+      "timestamp": "2025-10-28T06:35:09.688912"
     },
     {
       "test": "Auth Middleware - /partner/connect (invalid token)",
-      "success": false,
-      "details": "Expected 401, got 405: {\"detail\":\"Method Not Allowed\"}",
-      "response_time": 0.04904365539550781,
-      "timestamp": "2025-10-28T06:34:37.647926"
+      "success": true,
+      "details": "Correctly rejected invalid token",
+      "response_time": 0.05210471153259277,
+      "timestamp": "2025-10-28T06:35:09.741054"
     },
     {
       "test": "Auth Middleware - /chat/messages (no auth)",
       "success": true,
       "details": "Correctly rejected with 403",
-      "response_time": 0.010605096817016602,
-      "timestamp": "2025-10-28T06:34:37.658570"
+      "response_time": 0.009344339370727539,
+      "timestamp": "2025-10-28T06:35:09.750435"
     },
     {
       "test": "Auth Middleware - /chat/messages (invalid token)",
       "success": true,
       "details": "Correctly rejected invalid token",
-      "response_time": 0.010622262954711914,
-      "timestamp": "2025-10-28T06:34:37.669227"
+      "response_time": 0.008728265762329102,
+      "timestamp": "2025-10-28T06:35:09.759198"
     },
     {
       "test": "Auth Middleware - /memories (no auth)",
       "success": true,
       "details": "Correctly rejected with 403",
-      "response_time": 0.04832625389099121,
-      "timestamp": "2025-10-28T06:34:37.717586"
+      "response_time": 0.05009913444519043,
+      "timestamp": "2025-10-28T06:35:09.809327"
     },
     {
       "test": "Auth Middleware - /memories (invalid token)",
       "success": true,
       "details": "Correctly rejected invalid token",
-      "response_time": 0.050591230392456055,
-      "timestamp": "2025-10-28T06:34:37.768220"
+      "response_time": 0.01011347770690918,
+      "timestamp": "2025-10-28T06:35:09.819480"
     },
     {
       "test": "Auth Middleware - /partner/breakup (no auth)",
-      "success": false,
-      "details": "Expected 401/403, got 405",
-      "response_time": 0.005956888198852539,
-      "timestamp": "2025-10-28T06:34:37.774213"
+      "success": true,
+      "details": "Correctly rejected with 403",
+      "response_time": 0.04951667785644531,
+      "timestamp": "2025-10-28T06:35:09.869029"
     },
     {
       "test": "Auth Middleware - /partner/breakup (invalid token)",
-      "success": false,
-      "details": "Expected 401, got 405: {\"detail\":\"Method Not Allowed\"}",
-      "response_time": 0.006575107574462891,
-      "timestamp": "2025-10-28T06:34:37.780821"
+      "success": true,
+      "details": "Correctly rejected invalid token",
+      "response_time": 0.012609243392944336,
+      "timestamp": "2025-10-28T06:35:09.881679"
     },
     {
       "test": "POST /users/profile - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.04768204689025879,
-      "timestamp": "2025-10-28T06:34:37.828541"
+      "response_time": 0.04942822456359863,
+      "timestamp": "2025-10-28T06:35:09.931143"
     },
     {
       "test": "GET /users/profile - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.006617546081542969,
-      "timestamp": "2025-10-28T06:34:37.835198"
+      "response_time": 0.009564876556396484,
+      "timestamp": "2025-10-28T06:35:09.940752"
     },
     {
       "test": "GET /users/partner - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.006633281707763672,
-      "timestamp": "2025-10-28T06:34:37.841871"
+      "response_time": 0.008007049560546875,
+      "timestamp": "2025-10-28T06:35:09.948790"
     },
     {
       "test": "POST /partner/connect - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.04818129539489746,
-      "timestamp": "2025-10-28T06:34:37.890093"
+      "response_time": 0.049584150314331055,
+      "timestamp": "2025-10-28T06:35:09.998408"
     },
     {
       "test": "POST /chat/messages - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.007135152816772461,
-      "timestamp": "2025-10-28T06:34:37.897277"
+      "response_time": 0.008588790893554688,
+      "timestamp": "2025-10-28T06:35:10.007040"
     },
     {
       "test": "GET /chat/messages - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.007083892822265625,
-      "timestamp": "2025-10-28T06:34:37.904398"
+      "response_time": 0.00876927375793457,
+      "timestamp": "2025-10-28T06:35:10.015844"
     },
     {
       "test": "POST /memories - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.007409572601318359,
-      "timestamp": "2025-10-28T06:34:37.911851"
+      "response_time": 0.04958772659301758,
+      "timestamp": "2025-10-28T06:35:10.065467"
     },
     {
       "test": "GET /memories - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.006503582000732422,
-      "timestamp": "2025-10-28T06:34:37.918394"
+      "response_time": 0.008109807968139648,
+      "timestamp": "2025-10-28T06:35:10.073613"
     },
     {
       "test": "POST /partner/breakup - Structure",
       "success": true,
       "details": "Endpoint exists and requires auth (401)",
-      "response_time": 0.04753446578979492,
-      "timestamp": "2025-10-28T06:34:37.965974"
+      "response_time": 0.052129507064819336,
+      "timestamp": "2025-10-28T06:35:10.125774"
     }
   ]
 }
