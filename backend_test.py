@@ -107,7 +107,10 @@ class SoulLinkAPITester:
                 # Test with invalid auth header
                 headers = {"Authorization": "Bearer invalid_token"}
                 start_time = time.time()
-                response = self.session.get(f"{self.base_url}{endpoint}", headers=headers)
+                if endpoint in ["/partner/connect", "/partner/breakup"]:
+                    response = self.session.post(f"{self.base_url}{endpoint}", headers=headers)
+                else:
+                    response = self.session.get(f"{self.base_url}{endpoint}", headers=headers)
                 response_time = time.time() - start_time
                 
                 if response.status_code == 401:
